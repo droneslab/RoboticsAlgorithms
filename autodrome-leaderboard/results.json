@@ -1,0 +1,572 @@
+{
+  "rounds": [
+    {
+      "name": "Opening round",
+      "matches": [
+        {
+          "id": "1-1",
+          "groups": [
+            1,
+            12
+          ],
+          "winner": 1,
+          "override": null,
+          "sources": [],
+          "runs": [
+            "race-18ef0ed52ad575ae-b44b"
+          ]
+        },
+        {
+          "id": "1-2",
+          "groups": [
+            2,
+            11
+          ],
+          "winner": 11,
+          "override": null,
+          "sources": [],
+          "runs": [
+            "race-18ef0f053552da9b-ec87"
+          ]
+        },
+        {
+          "id": "1-3",
+          "groups": [
+            3,
+            10
+          ],
+          "winner": 10,
+          "override": null,
+          "sources": [],
+          "runs": [
+            "race-18ef0f3e807f5cf3-b942"
+          ]
+        },
+        {
+          "id": "1-4",
+          "groups": [
+            4,
+            9
+          ],
+          "winner": 9,
+          "override": {
+            "winner": 9,
+            "reason": "Group 9 advanced better"
+          },
+          "sources": [],
+          "runs": [
+            "race-18ef0f83ba55c5a8-b82a"
+          ]
+        },
+        {
+          "id": "1-6",
+          "groups": [
+            6,
+            7
+          ],
+          "winner": 7,
+          "override": null,
+          "sources": [],
+          "runs": [
+            "race-18ef0fdfe6bc5713-4b80"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Second round",
+      "matches": [
+        {
+          "id": "2-1",
+          "groups": [
+            1,
+            11
+          ],
+          "winner": 11,
+          "override": null,
+          "sources": [
+            "1-1",
+            "1-2"
+          ],
+          "runs": [
+            "race-18ef106f04fd1757-6c29",
+            "race-18ef12325651da46-75c0"
+          ]
+        },
+        {
+          "id": "2-2",
+          "groups": [
+            10,
+            9
+          ],
+          "winner": null,
+          "override": null,
+          "sources": [
+            "1-3",
+            "1-4"
+          ],
+          "runs": [
+            "race-18ef10e40416d00e-2596",
+            "race-18ef114426963319-3eed",
+            "race-18ef11a8afe55369-9214"
+          ]
+        },
+        {
+          "id": "2-3",
+          "groups": [
+            8,
+            7
+          ],
+          "winner": 8,
+          "override": null,
+          "sources": [
+            "1-5",
+            "1-6"
+          ],
+          "runs": [
+            "race-18ef1164ea6c034c-f8c4"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Semifinals",
+      "matches": [
+        {
+          "id": "3-1",
+          "groups": [
+            11,
+            8
+          ],
+          "winner": 8,
+          "override": null,
+          "sources": [
+            "2-1",
+            "2-3"
+          ],
+          "runs": [
+            "race-18ef126b3c9bae12-fedb"
+          ]
+        }
+      ]
+    }
+  ],
+  "races": [
+    {
+      "run_id": "race-18ef126b3c9bae12-fedb",
+      "groups": [
+        11,
+        8
+      ],
+      "status": "complete",
+      "start_gate": 1,
+      "winner": 8,
+      "cars": {
+        "1": {
+          "lap_complete": false,
+          "lap_time_s": null,
+          "obstacle_collisions": 1,
+          "car_contacts": 0,
+          "gates_passed": 19,
+          "total_gates": 27
+        },
+        "2": {
+          "lap_complete": true,
+          "lap_time_s": 58.286,
+          "obstacle_collisions": 0,
+          "car_contacts": 0,
+          "gates_passed": 27,
+          "total_gates": 27
+        }
+      },
+      "elapsed_s": 134.25,
+      "ended_at": "2026-12-07T20:26:15.082190+00:00",
+      "media": {
+        "mp4": "./replays/race-18ef126b3c9bae12-fedb.mp4"
+      },
+      "round": "Semifinals",
+      "match": "3-1"
+    },
+    {
+      "run_id": "race-18ef12325651da46-75c0",
+      "groups": [
+        1,
+        11
+      ],
+      "status": "complete",
+      "start_gate": 1,
+      "winner": 11,
+      "cars": {
+        "1": {
+          "lap_complete": true,
+          "lap_time_s": 154.889,
+          "obstacle_collisions": 0,
+          "car_contacts": 1,
+          "gates_passed": 27,
+          "total_gates": 27
+        },
+        "2": {
+          "lap_complete": true,
+          "lap_time_s": 114.072,
+          "obstacle_collisions": 0,
+          "car_contacts": 1,
+          "gates_passed": 27,
+          "total_gates": 27
+        }
+      },
+      "elapsed_s": 154.9,
+      "ended_at": "2026-12-07T20:22:44.024265+00:00",
+      "media": {
+        "mp4": "./replays/race-18ef12325651da46-75c0.mp4"
+      },
+      "round": "Second round",
+      "match": "2-1"
+    },
+    {
+      "run_id": "race-18ef11a8afe55369-9214",
+      "groups": [
+        10,
+        9
+      ],
+      "status": "complete",
+      "start_gate": 1,
+      "cars": {
+        "1": {
+          "lap_complete": false,
+          "lap_time_s": null,
+          "obstacle_collisions": 1,
+          "car_contacts": 0,
+          "gates_passed": 10,
+          "total_gates": 27
+        },
+        "2": {
+          "lap_complete": false,
+          "lap_time_s": null,
+          "obstacle_collisions": 2,
+          "car_contacts": 0,
+          "gates_passed": 19,
+          "total_gates": 27
+        }
+      },
+      "elapsed_s": 113.0,
+      "ended_at": "2026-12-07T20:11:58.543298+00:00",
+      "media": {
+        "mp4": "./replays/race-18ef11a8afe55369-9214.mp4"
+      },
+      "round": "Second round",
+      "match": "2-2"
+    },
+    {
+      "run_id": "race-18ef1164ea6c034c-f8c4",
+      "groups": [
+        8,
+        7
+      ],
+      "status": "interrupted",
+      "start_gate": 1,
+      "winner": 8,
+      "cars": {
+        "1": {
+          "lap_complete": true,
+          "lap_time_s": 58.582,
+          "obstacle_collisions": 0,
+          "car_contacts": 0,
+          "gates_passed": 27,
+          "total_gates": 27
+        },
+        "2": {
+          "lap_complete": false,
+          "lap_time_s": null,
+          "obstacle_collisions": 0,
+          "car_contacts": 23,
+          "gates_passed": 7,
+          "total_gates": 27
+        }
+      },
+      "elapsed_s": 218.55,
+      "ended_at": "2026-12-07T20:08:55.245909+00:00",
+      "media": {
+        "mp4": "./replays/race-18ef1164ea6c034c-f8c4.mp4"
+      },
+      "round": "Second round",
+      "match": "2-3"
+    },
+    {
+      "run_id": "race-18ef114426963319-3eed",
+      "groups": [
+        10,
+        9
+      ],
+      "status": "complete",
+      "start_gate": 1,
+      "cars": {
+        "1": {
+          "lap_complete": false,
+          "lap_time_s": null,
+          "obstacle_collisions": 0,
+          "car_contacts": 0,
+          "gates_passed": 1,
+          "total_gates": 27
+        },
+        "2": {
+          "lap_complete": false,
+          "lap_time_s": null,
+          "obstacle_collisions": 2,
+          "car_contacts": 0,
+          "gates_passed": 19,
+          "total_gates": 27
+        }
+      },
+      "elapsed_s": 103.9,
+      "ended_at": "2026-12-07T20:04:36.061737+00:00",
+      "media": {
+        "mp4": "./replays/race-18ef114426963319-3eed.mp4"
+      },
+      "round": "Second round",
+      "match": "2-2"
+    },
+    {
+      "run_id": "race-18ef10e40416d00e-2596",
+      "groups": [
+        10,
+        9
+      ],
+      "status": "complete",
+      "start_gate": 1,
+      "cars": {
+        "1": {
+          "lap_complete": false,
+          "lap_time_s": null,
+          "obstacle_collisions": 0,
+          "car_contacts": 0,
+          "gates_passed": 1,
+          "total_gates": 27
+        },
+        "2": {
+          "lap_complete": false,
+          "lap_time_s": null,
+          "obstacle_collisions": 41,
+          "car_contacts": 0,
+          "gates_passed": 20,
+          "total_gates": 27
+        }
+      },
+      "elapsed_s": 379.05,
+      "ended_at": "2026-12-07T20:02:25.915412+00:00",
+      "media": {
+        "mp4": "./replays/race-18ef10e40416d00e-2596.mp4"
+      },
+      "round": "Second round",
+      "match": "2-2"
+    },
+    {
+      "run_id": "race-18ef106f04fd1757-6c29",
+      "groups": [
+        1,
+        11
+      ],
+      "status": "complete",
+      "start_gate": 1,
+      "winner": 1,
+      "cars": {
+        "1": {
+          "lap_complete": true,
+          "lap_time_s": 155.841,
+          "obstacle_collisions": 0,
+          "car_contacts": 1,
+          "gates_passed": 27,
+          "total_gates": 27
+        },
+        "2": {
+          "lap_complete": false,
+          "lap_time_s": null,
+          "obstacle_collisions": 1,
+          "car_contacts": 1,
+          "gates_passed": 3,
+          "total_gates": 27
+        }
+      },
+      "elapsed_s": 259.975,
+      "ended_at": "2026-12-07T19:52:02.170617+00:00",
+      "media": {
+        "mp4": "./replays/race-18ef106f04fd1757-6c29.mp4"
+      },
+      "round": "Second round",
+      "match": "2-1"
+    },
+    {
+      "run_id": "race-18ef0fdfe6bc5713-4b80",
+      "groups": [
+        6,
+        7
+      ],
+      "status": "complete",
+      "start_gate": 1,
+      "winner": 7,
+      "cars": {
+        "1": {
+          "lap_complete": false,
+          "lap_time_s": null,
+          "obstacle_collisions": 1,
+          "car_contacts": 0,
+          "gates_passed": 1,
+          "total_gates": 27
+        },
+        "2": {
+          "lap_complete": true,
+          "lap_time_s": 366.068,
+          "obstacle_collisions": 0,
+          "car_contacts": 0,
+          "gates_passed": 27,
+          "total_gates": 27
+        }
+      },
+      "elapsed_s": 526.1,
+      "ended_at": "2026-12-07T19:46:26.991783+00:00",
+      "media": {
+        "mp4": "./replays/race-18ef0fdfe6bc5713-4b80.mp4"
+      },
+      "round": "Opening round",
+      "match": "1-6"
+    },
+    {
+      "run_id": "race-18ef0f83ba55c5a8-b82a",
+      "groups": [
+        4,
+        9
+      ],
+      "status": "interrupted",
+      "start_gate": 1,
+      "cars": {
+        "1": {
+          "lap_complete": false,
+          "lap_time_s": null,
+          "obstacle_collisions": 0,
+          "car_contacts": 0,
+          "gates_passed": 7,
+          "total_gates": 27
+        },
+        "2": {
+          "lap_complete": false,
+          "lap_time_s": null,
+          "obstacle_collisions": 0,
+          "car_contacts": 0,
+          "gates_passed": 22,
+          "total_gates": 27
+        }
+      },
+      "elapsed_s": 202.15,
+      "ended_at": "2026-12-07T19:34:12.713460+00:00",
+      "media": {
+        "mp4": "./replays/race-18ef0f83ba55c5a8-b82a.mp4"
+      },
+      "round": "Opening round",
+      "match": "1-4"
+    },
+    {
+      "run_id": "race-18ef0f3e807f5cf3-b942",
+      "groups": [
+        3,
+        10
+      ],
+      "status": "interrupted",
+      "start_gate": 1,
+      "winner": 10,
+      "cars": {
+        "1": {
+          "lap_complete": false,
+          "lap_time_s": null,
+          "obstacle_collisions": 0,
+          "car_contacts": 0,
+          "gates_passed": 7,
+          "total_gates": 27
+        },
+        "2": {
+          "lap_complete": true,
+          "lap_time_s": 54.036,
+          "obstacle_collisions": 0,
+          "car_contacts": 0,
+          "gates_passed": 27,
+          "total_gates": 27
+        }
+      },
+      "elapsed_s": 189.575,
+      "ended_at": "2026-12-07T19:29:01.148537+00:00",
+      "media": {
+        "mp4": "./replays/race-18ef0f3e807f5cf3-b942.mp4"
+      },
+      "round": "Opening round",
+      "match": "1-3"
+    },
+    {
+      "run_id": "race-18ef0f053552da9b-ec87",
+      "groups": [
+        2,
+        11
+      ],
+      "status": "complete",
+      "start_gate": 1,
+      "winner": 11,
+      "cars": {
+        "1": {
+          "lap_complete": true,
+          "lap_time_s": 127.169,
+          "obstacle_collisions": 0,
+          "car_contacts": 0,
+          "gates_passed": 27,
+          "total_gates": 27
+        },
+        "2": {
+          "lap_complete": true,
+          "lap_time_s": 107.933,
+          "obstacle_collisions": 0,
+          "car_contacts": 0,
+          "gates_passed": 27,
+          "total_gates": 27
+        }
+      },
+      "elapsed_s": 127.175,
+      "ended_at": "2026-12-07T19:24:02.950650+00:00",
+      "media": {
+        "mp4": "./replays/race-18ef0f053552da9b-ec87.mp4"
+      },
+      "round": "Opening round",
+      "match": "1-2"
+    },
+    {
+      "run_id": "race-18ef0ed52ad575ae-b44b",
+      "groups": [
+        1,
+        12
+      ],
+      "status": "complete",
+      "start_gate": 1,
+      "winner": 1,
+      "cars": {
+        "1": {
+          "lap_complete": true,
+          "lap_time_s": 157.601,
+          "obstacle_collisions": 0,
+          "car_contacts": 0,
+          "gates_passed": 27,
+          "total_gates": 27
+        },
+        "2": {
+          "lap_complete": true,
+          "lap_time_s": 167.602,
+          "obstacle_collisions": 0,
+          "car_contacts": 0,
+          "gates_passed": 27,
+          "total_gates": 27
+        }
+      },
+      "elapsed_s": 167.625,
+      "ended_at": "2026-12-07T19:21:18.764476+00:00",
+      "media": {
+        "mp4": "./replays/race-18ef0ed52ad575ae-b44b.mp4"
+      },
+      "round": "Opening round",
+      "match": "1-1"
+    }
+  ]
+}

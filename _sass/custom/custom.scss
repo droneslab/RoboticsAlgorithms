@@ -61,6 +61,11 @@ summary {
   margin: auto;
 }
 
+.site-nav .nav-list-link[href$="/autodrome-leaderboard/"] {
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
 .main-content {
   a {
     overflow-wrap: anywhere;

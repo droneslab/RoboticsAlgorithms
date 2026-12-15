@@ -1,0 +1,81 @@
+---
+layout: null
+title: "F26_Autodrome_Leaderboard"
+nav_order: "zz-autodrome-leaderboard"
+permalink: /autodrome-leaderboard/
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AUTODROME gated race leaderboard, timing, and race replays.">
+  <title>Race Results · AUTODROME</title>
+  <link rel="stylesheet" href="./race-results.css">
+  <script src="./race-results-common.js" defer></script>
+  <script src="./race-results.js" defer></script>
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="shell masthead">
+      <a href="#top" class="brand"><span class="checker" aria-hidden="true"></span>AUTODROME</a>
+      <nav aria-label="Results and course navigation">
+        <a href="{{ '/' | relative_url }}">Course home</a>
+        <a href="#leaderboard">Leaderboard</a>
+        <a href="#replays">Race replays</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell">
+    <section class="overview" aria-labelledby="page-title">
+      <div class="headline">
+        <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true"></span> F1TENTH · Gated tournament</p>
+        <h1 id="page-title">Race <em>results</em></h1>
+        <p class="intro">Follow the bracket, compare race timing, and replay every recorded run on the ESP circuit.</p>
+        <dl id="overview-stats" class="overview-stats" hidden></dl>
+      </div>
+      <figure id="featured" class="featured">
+        <img src="./circuit.jpg" alt="Cars on AUTODROME’s ESP circuit in the Unity simulator" width="726" height="430">
+        <figcaption id="featured-caption" hidden></figcaption>
+      </figure>
+    </section>
+    <p id="results-status" class="load-status" role="status">Loading race results…</p>
+    <section id="leaderboard" class="section" aria-labelledby="bracket-title" hidden>
+      <header class="section-heading">
+        <div>
+          <p class="eyebrow">Tournament bracket</p>
+          <h2 id="bracket-title">Leaderboard</h2>
+        </div>
+        <p id="bracket-note"></p>
+      </header>
+      <div id="bracket" class="bracket"></div>
+    </section>
+    <section id="replays" class="section" aria-labelledby="replays-title" hidden>
+      <header class="section-heading">
+        <div>
+          <p class="eyebrow">Race archive</p>
+          <h2 id="replays-title">Results &amp; replays</h2>
+        </div>
+        <label id="round-filter-label" class="round-filter" hidden>
+          Round
+          <select id="round-filter"></select>
+        </label>
+      </header>
+      <div id="race-history" class="race-history"></div>
+    </section>
+  </main>
+  <dialog id="replay-dialog" aria-labelledby="replay-title">
+    <div class="replay-viewer" id="replay-viewer">
+      <div class="replay-heading">
+        <h2 id="replay-title">Race replay</h2>
+        <form method="dialog">
+          <button type="button" class="quiet-button" id="replay-fullscreen" aria-pressed="false">Full screen</button>
+          <button class="quiet-button">Close</button>
+        </form>
+      </div>
+      <video id="replay-video" controls playsinline preload="metadata" hidden></video>
+      <p id="replay-error" class="replay-error" role="status" hidden>Replay unavailable. Close the player and try again.</p>
+    </div>
+  </dialog>
+</body>
+</html>
